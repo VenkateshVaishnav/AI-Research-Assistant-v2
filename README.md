@@ -4,6 +4,19 @@ An end-to-end AI-powered Research Assistant built using FastAPI, Streamlit, Lang
 
 The application enables users to upload documents, ingest URLs, perform Retrieval-Augmented Generation (RAG), and receive context-aware answers generated through a multi-agent workflow.
 
+## Project Highlights
+
+* Multi-Agent AI Workflow using LangGraph
+* Retrieval-Augmented Generation (RAG)
+* ChromaDB Vector Database
+* Local LLM Inference with Ollama
+* MLflow Experiment Tracking
+* FastAPI Backend
+* Streamlit Frontend
+* Dockerized Deployment
+* PDF & URL Knowledge Ingestion
+
+
 ---
 
 ## Features
