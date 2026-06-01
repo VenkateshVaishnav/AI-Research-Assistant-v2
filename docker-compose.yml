@@ -1,0 +1,42 @@
+version: "3.9"
+
+services:
+
+  backend:
+
+    build: .
+
+    container_name: ai-research-backend
+
+    ports:
+      - "8000:8000"
+
+    env_file:
+      - .env
+
+    volumes:
+      - ./data:/app/data
+      - ./vectorstore:/app/vectorstore
+      - ./mlruns:/app/mlruns
+
+    restart: unless-stopped
+
+
+  streamlit:
+
+    build: .
+
+    container_name: ai-research-streamlit
+
+    command: streamlit run app/frontend/streamlit_app.py --server.address=0.0.0.0
+
+    ports:
+      - "8501:8501"
+
+    env_file:
+      - .env
+
+    depends_on:
+      - backend
+
+    restart: unless-stopped

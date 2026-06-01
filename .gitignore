@@ -1,0 +1,62 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+
+venv/
+env/
+.venv/
+
+# Environment Variables
+
+.env
+
+# Streamlit
+
+.streamlit/
+
+# Logs
+
+*.log
+
+# VS Code
+
+.vscode/
+
+# Pytest
+
+.pytest_cache/
+
+# MLflow
+
+mlruns/
+
+# ChromaDB
+
+vectorstore/
+
+# Uploaded Data
+
+data/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Build
+
+build/
+dist/
+*.egg-info/
+
+# Docker
+
+docker-data/
